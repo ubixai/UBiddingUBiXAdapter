@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'UBiddingUBiXAdapter'
-  s.version          = '2.12.1.1'
+  s.version          = '2.12.1.11.0'
   s.summary          = 'UBiddingUBiXAdapter'
   s.homepage         = 'https://www.ubixai.com/product/md'
   s.author           = { 'zhugq' => 'guoqiang.zhu@ubixai.com' }
@@ -11,6 +11,6 @@ Pod::Spec.new do |s|
   s.static_framework = true
   s.vendored_frameworks = 'UBiddingUBiXAdapter.xcframework'
 
-  s.dependency 'UBiXMerakSDK', '2.12.1'
+  s.dependency 'UBiXMerakSDK', '2.12.1.11'
   s.dependency 'UBiddingAdSDK'
 end
