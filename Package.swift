@@ -19,7 +19,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/ubixai/UBiddingAdSDK.git",
-            exact: "4.1.2-13"
+            from: "4.2.0"
         ),
         .package(
             url: "https://github.com/ubixai/UBiXAdSDK.git",

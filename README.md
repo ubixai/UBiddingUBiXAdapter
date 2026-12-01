@@ -13,7 +13,7 @@ CocoaPods 版本是 `2.12.2.0`。Swift Package Manager 使用 tag `2.12.2-0`。�
 )
 ```
 
-这个包会带上 `UBiddingAdSDK` `4.1.2-13` 和 `UBiXMerakSDK` `2.12.2`。`UBiddingAdSDK` 再带上 `UBiXDaq` `2.8.1`。
+这个包会带上 `UBiddingAdSDK` `4.2.0 及以上` 和 `UBiXMerakSDK` `2.12.2`。`UBiddingAdSDK` 再带上 `UBiXDaq` `2.8.1`。
 
 ```objc
 @import UBiddingUBiXAdapter;
